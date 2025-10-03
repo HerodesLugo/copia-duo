@@ -1,0 +1,11 @@
+{
+  "extends": "@workspace/typescript-config/react-library.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@workspace/ui/*": ["./src/*"]
+    }
+  },
+  "include": [".", "../../apps/web/components/ui/app-sidebar.tsx"],
+  "exclude": ["node_modules", "dist"]
+}
